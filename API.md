@@ -21,19 +21,19 @@
 
 ```json
 {
-  "_id":1,
-  "deck_name":"Название колоды",
-  "levels":{
-    "1":{
-      "items":{
-        "id1":{
-          "item_name":"ООП",
-          "description":"Описание",
-          "mnemonic":"Мнемоника"
+    "_id":1,
+    "deck_name":"Название колоды",
+    "levels":{
+        "1":{
+            "items":{
+                "id1":{
+                    "item_name":"ООП",
+                    "description":"Описание",
+                    "mnemonic":"Мнемоника"
+                }
+            }
         }
-      }
     }
-  }
 }
 ```
 
