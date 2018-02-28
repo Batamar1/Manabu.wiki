@@ -20,6 +20,22 @@
 ### Получение уроков из определённой колоды
 #### _GET_`/api/v1/deck/**{id}**/lessons`
 
+`{
+  "_id":1,
+  "deck_name":"Название колоды",
+  "levels":{
+    "1":{
+      "items":{
+        "id1":{
+          "item_name":"ООП",
+          "description":"Описание",
+          "mnemonic":"Мнемоника"
+        }
+      }
+    }
+  }
+}`
+
 /api/v1/auth/login - авторизация POST 
 /api/v1/decks/get - все деки GET
 /api/v1/deck/$id/lessons - доступные уроки GET
