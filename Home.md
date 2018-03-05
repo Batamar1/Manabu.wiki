@@ -3,4 +3,4 @@
 * [Суть](https://github.com/Batamar1/Manabu/wiki/Суть)
 * [Аудитория](https://github.com/Batamar1/Manabu/wiki/Аудитория)
 * [Конкуренты](https://github.com/Batamar1/Manabu/wiki/Конкуренты)
-* [Конкуренты](https://github.com/Batamar1/Manabu/wiki/%D0%9A%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%BE%D1%87%D0%BA%D0%B8)
+* [Картиночки](https://github.com/Batamar1/Manabu/wiki/%D0%9A%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%BE%D1%87%D0%BA%D0%B8)
